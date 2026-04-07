@@ -129,6 +129,7 @@ Decision outputs:
 
 Generated `microgrid_decision_system.csv`
 
+
 ### 7. Final Analysis
 - Solar vs Load comparison
 - Battery behavior
@@ -138,6 +139,18 @@ Generated `microgrid_decision_system.csv`
 ---
 
 ## Results
+
+### Solar vs Load
+
+![Solar vs Load](outputs/plots/Solar_v_Load.png)
+
+### Energy Balance
+
+![Energy Balance](outputs/plots/energy_balance.png)
+
+### Battery Level
+
+![Battery](outputs/plots/battery_level.png)
 
 ### Solar Supply vs Load Demand
 
@@ -226,6 +239,14 @@ outputs/graphs
 
 
 ---
+
+## Research Objective
+
+To develop an intelligent smart microgrid energy management system 
+that integrates load forecasting, solar generation prediction, 
+battery storage simulation, and grid interaction for efficient 
+renewable energy utilization and energy planning.
+
 
 ## Conclusion
 
